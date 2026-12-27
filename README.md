@@ -12,7 +12,7 @@ Most of what a desktop normally gets from the operating system is built here ins
 
 MONOLITH is finished at 1.0.2. Its successor is [M0N0LITH-2](https://github.com/DanielMellen-University/M0N0LITH-2), written in [Relic](https://github.com/DanielMellen-University/Relic).
 
-![MONOLITH desktop with the Text Editor, Terminal and Filesystem open, then Snake launched from the Start menu](docs/demo.gif)
+![MONOLITH desktop with the Text Editor, Terminal and Filesystem open. The Terminal lists and reads files, makes a folder that shows up in Filesystem, and Snake is launched from the Start menu.](docs/demo.gif)
 
 **Status:** 1.0.2 (November 2026). See the [roadmap](docs/ROADMAP.md).
 
