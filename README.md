@@ -140,6 +140,7 @@ This is not whole-program formal verification. The models leave SDL, OS locks, a
 | [Using the desktop](docs/desktop.md) | Windows, taskbar, Start menu, desktop icons, shortcuts |
 | [Architecture](docs/architecture.md) | Window manager, app model, rendering, input |
 | [Filesystem](docs/filesystem.md) | Virtual paths, host storage, file API |
+| [Limits](docs/internals/limits.md) | Every fixed size and count limit |
 | [App guides](docs/README.md#apps) | One page per app |
 | [Development](docs/README.md#development) | Building, testing, CI, repo layout, contributing |
 | [Roadmap](docs/ROADMAP.md) | Current release, what 1.0 includes, and what it leaves out |
