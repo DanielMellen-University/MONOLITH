@@ -92,6 +92,30 @@ On first launch MONOLITH creates `~/.monolith/fs/` and opens Terminal, Filesyste
 
 ## How it works
 
+```mermaid
+flowchart TD
+    Main["main.cpp<br/>SDL2 setup, event loop, session save on quit"]
+    WM["WindowManager<br/>frames, drag and resize, focus, taskbar, Start menu, desktop icons, wallpaper, sessions"]
+    Reg["AppRegistry<br/>one table for the Start menu, desktop icons and session restore"]
+    Apps["Apps, one App object per window<br/>Terminal, Text Editor, Filesystem, Drawing, Settings, Snake, Minesweeper, Pong, Breakout"]
+    Ctl["IWindowController<br/>how an app asks the shell to open a file, change settings or notify others"]
+    FS["Filesystem<br/>virtual paths mapped to ~/.monolith/fs/"]
+    DS["DesktopSettings<br/>~/.monolith/desktop_settings.txt"]
+    AW["Atomic writer<br/>write a temp file, sync, rename into place"]
+    Host[("Host disk under ~/.monolith/")]
+
+    Main --> WM
+    WM --> Reg
+    WM --> Apps
+    Apps -- "calls" --> Ctl
+    Ctl -- "handled by" --> WM
+    Apps -- "read and write files" --> FS
+    WM --> DS
+    FS --> AW
+    DS --> AW
+    AW --> Host
+```
+
 - **One SDL window.** The whole desktop is drawn inside a fixed 1280x720 SDL window. The window manager draws frames, the taskbar and the Start menu, and gives each app a client rectangle to render into.
 - **Native apps.** Each app is a C++ class implementing the `App` interface (`render`, `handleEvent`, `update`, plus focus, resize and file callbacks). Apps never call each other. They ask the shell for things through `IWindowController`, for example "open this path" or "set the wallpaper".
 - **Internal filesystem.** Apps use virtual paths like `/home/monolith/notes.txt`. The `Filesystem` class maps them to `~/.monolith/fs/` on the host and writes every file atomically, so a failed save never leaves a half-written file.
