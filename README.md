@@ -4,7 +4,7 @@
 ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?style=flat-square)
 ![CMake 3.16+](https://img.shields.io/badge/CMake-3.16%2B-064F8C?style=flat-square)
 ![Linux](https://img.shields.io/badge/platform-Linux-555555?style=flat-square)
-[![License: MIT](https://img.shields.io/badge/license-MIT-8fd19a?style=flat-square)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-8fd19a?style=flat-square)](https://github.com/DanielMellen-University/MONOLITH/blob/main/LICENSE)
 
 MONOLITH is a small desktop environment that runs as one Linux program. It is written in C++23 on SDL2 and draws everything itself inside a single window: a window manager with overlapping windows, a taskbar, a Start menu and desktop icons, plus nine built-in apps. Its files live in their own filesystem under `~/.monolith/`, kept apart from the rest of your home folder. You start one binary and work inside it.
 
