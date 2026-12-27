@@ -118,7 +118,8 @@ flowchart TD
 
 - **One SDL window.** The whole desktop is drawn inside a fixed 1280x720 SDL window. The window manager draws frames, the taskbar and the Start menu, and gives each app a client rectangle to render into.
 - **Native apps.** Each app is a C++ class implementing the `App` interface (`render`, `handleEvent`, `update`, plus focus, resize and file callbacks). Apps never call each other. They ask the shell for things through `IWindowController`, for example "open this path" or "set the wallpaper".
-- **Internal filesystem.** Apps use virtual paths like `/home/monolith/notes.txt`. The `Filesystem` class maps them to `~/.monolith/fs/` on the host and writes every file atomically, so a failed save never leaves a half-written file.
+- **Internal filesystem.** Apps use virtual paths like `/home/monolith/notes.txt`. The `Filesystem` class maps them to `~/.monolith/fs/` on the host. Terminal, Text Editor, Filesystem, Drawing and Settings share one `Filesystem` instance.
+- **Atomic writes.** Every write goes to a hidden temporary file next to the target and is renamed into place only after it is fully written and synced, so a failed save never leaves a half-written file.
 - **App registry.** One table in `src/window/AppRegistry.hpp` drives the Start menu, the desktop icons and session restore.
 
 Read [Architecture](docs/architecture.md) for the full picture.
