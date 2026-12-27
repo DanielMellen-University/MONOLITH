@@ -32,7 +32,7 @@ MONOLITH is finished. Its successor is [M0N0LITH-2](https://github.com/DanielMel
 
 Every app can run in several windows at once. Open them from the Start menu (games are under **Games**) or from the desktop icons.
 
-## Build and run
+## Quick start
 
 You need a C++23 compiler (CI uses GCC 13 on Ubuntu 24.04), CMake 3.16 or newer, pkg-config, Python 3, SDL2, and SDL2_ttf 2.0.18 or newer.
 
