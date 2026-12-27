@@ -34,7 +34,7 @@ Every app can run in several windows at once. Open them from the Start menu (gam
 
 ## Quick start
 
-You need a C++23 compiler (CI uses GCC 13 on Ubuntu 24.04), CMake 3.16 or newer, pkg-config, Python 3, SDL2, and SDL2_ttf 2.0.18 or newer.
+MONOLITH builds on Linux. You need a C++23 compiler (CI uses GCC 13 on Ubuntu 24.04), CMake 3.16 or newer, pkg-config, Python 3, SDL2, and SDL2_ttf 2.0.18 or newer.
 
 On Ubuntu, Debian or Pop!_OS:
 
