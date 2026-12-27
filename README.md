@@ -1,6 +1,6 @@
 # MONOLITH
 
-[![Headless verification](https://github.com/DanielMellen-University/MONOLITH/actions/workflows/headless.yml/badge.svg?branch=main)](https://github.com/DanielMellen-University/MONOLITH/actions/workflows/headless.yml)
+[![CI](https://github.com/DanielMellen-University/MONOLITH/actions/workflows/headless.yml/badge.svg?branch=main)](https://github.com/DanielMellen-University/MONOLITH/actions/workflows/headless.yml)
 ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?style=flat-square)
 ![CMake 3.16+](https://img.shields.io/badge/CMake-3.16%2B-064F8C?style=flat-square)
 ![Linux](https://img.shields.io/badge/platform-Linux-555555?style=flat-square)
