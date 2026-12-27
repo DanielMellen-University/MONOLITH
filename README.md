@@ -32,6 +32,16 @@ MONOLITH is finished. Its successor is [M0N0LITH-2](https://github.com/DanielMel
 
 Every app can run in several windows at once. Open them from the Start menu (games are under **Games**) or from the desktop icons.
 
+## Features
+
+- **Windows.** Drag by the title bar, resize from any edge or corner, and minimize, maximize or close from the title bar buttons. Click a window to bring it to the front.
+- **Taskbar and Start menu.** One taskbar button per window and a clock. The Start menu opens with the Start button or Ctrl+Escape, and you can type to filter it.
+- **Desktop icons.** Terminal, Filesystem, Editor, Drawing and Settings sit on the left. Double-click to open one.
+- **Keyboard.** Alt+Tab and Alt+Shift+Tab switch windows.
+- **Files.** Text files open in the Text Editor and `.modr` drawings open in Drawing. A file is open in at most one window at a time.
+- **Sessions.** On quit, MONOLITH saves open windows, their positions and the files open in Editor and Drawing, and restores them on the next launch.
+- **Appearance.** Settings changes the desktop color, wallpaper image and fit, 12 or 24 hour clock, and text size.
+
 ## Quick start
 
 MONOLITH builds on Linux. You need a C++23 compiler (CI uses GCC 13 on Ubuntu 24.04), CMake 3.16 or newer, pkg-config, Python 3, SDL2, and SDL2_ttf 2.0.18 or newer.
