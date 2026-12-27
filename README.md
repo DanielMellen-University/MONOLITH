@@ -6,7 +6,7 @@
 ![Linux](https://img.shields.io/badge/platform-Linux-555555?style=flat-square)
 [![License: MIT](https://img.shields.io/badge/license-MIT-8fd19a?style=flat-square)](LICENSE)
 
-MONOLITH is a personal mini-OS that runs as a single Linux program. It is a desktop environment written in C++23 on SDL2: a window manager with a taskbar, Start menu and desktop icons, nine built-in apps, and its own filesystem stored under `~/.monolith/`. You start one binary and do your work inside it.
+MONOLITH is a small desktop environment that runs as one Linux program. It is written in C++23 on SDL2 and draws everything itself inside a single window: a window manager with overlapping windows, a taskbar, a Start menu and desktop icons, plus nine built-in apps. Its files live in their own filesystem under `~/.monolith/`, kept apart from the rest of your home folder. You start one binary and work inside it.
 
 MONOLITH is finished. Its successor is [M0N0LITH-2](https://github.com/DanielMellen-University/M0N0LITH-2), written in [Relic](https://github.com/DanielMellen-University/Relic).
 
