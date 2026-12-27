@@ -88,7 +88,7 @@ To run the headless test suite that CI runs:
 ctest --test-dir build --output-on-failure
 ```
 
-On first launch MONOLITH creates `~/.monolith/fs/` and opens Terminal, Filesystem, Text Editor (on `welcome.txt`) and Settings. When you quit, it saves your open windows to `~/.monolith/session.txt` and restores them next time.
+On first launch, with no saved session, MONOLITH creates `~/.monolith/fs/` and opens Terminal, Filesystem, Text Editor (on `welcome.txt`) and Settings. When you quit, it saves your open windows to `~/.monolith/session.txt` and restores them next time.
 
 ## How it works
 
