@@ -147,7 +147,7 @@ This is not whole-program formal verification. The models leave SDL, OS locks, a
 
 ## Scope
 
-MONOLITH is a normal Linux application, not an operating system kernel. The programming language is [Relic](https://github.com/DanielMellen-University/Relic). The successor desktop is [M0N0LITH-2](https://github.com/DanielMellen-University/M0N0LITH-2) (MONOLITH 2), in its own repository.
+Despite the name, MONOLITH is a normal Linux application, not an operating system kernel. It has no custom language of its own. The related language project is [Relic](https://github.com/DanielMellen-University/Relic). The successor desktop is [M0N0LITH-2](https://github.com/DanielMellen-University/M0N0LITH-2) (MONOLITH 2), in its own repository.
 
 ## License
 
