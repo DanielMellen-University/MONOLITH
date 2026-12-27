@@ -59,6 +59,12 @@ Run from the repository root so the bundled font and sample wallpapers in `asset
 ./build/monolith
 ```
 
+To run the headless test suite that CI runs:
+
+```bash
+ctest --test-dir build --output-on-failure
+```
+
 On first launch MONOLITH creates `~/.monolith/fs/` and opens Terminal, Filesystem, Text Editor (on `welcome.txt`) and Settings. When you quit, it saves your open windows to `~/.monolith/session.txt` and restores them next time.
 
 ## How it works
