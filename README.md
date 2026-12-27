@@ -42,6 +42,19 @@ Every app can run in several windows at once. Open them from the Start menu (gam
 - **Sessions.** On quit, MONOLITH saves open windows, their positions and the files open in Editor and Drawing, and restores them on the next launch.
 - **Appearance.** Settings changes the desktop color, wallpaper image and fit, 12 or 24 hour clock, and text size.
 
+## Limits
+
+- Linux only. CI builds on Ubuntu 24.04.
+- The desktop is a fixed 1280x720 window. It does not resize.
+- Windows do not snap or tile.
+- The nine apps are compiled in. There is no way to install other apps.
+- The internal filesystem has paths, files and folders, but no permissions or owners.
+- Session restore brings back the window layout and open files, not unsaved edits.
+- The Text Editor opens documents up to 16 MiB and 65,536 lines. A Drawing canvas is at most 4096 pixels per side.
+- Settings offers six background colors and three wallpaper fit modes. There is no file picker for wallpapers; you type the path.
+
+More limits are listed in [internals/limits.md](docs/internals/limits.md).
+
 ## Quick start
 
 MONOLITH builds on Linux. You need a C++23 compiler (CI uses GCC 13 on Ubuntu 24.04), CMake 3.16 or newer, pkg-config, Python 3, SDL2, and SDL2_ttf 2.0.18 or newer.
