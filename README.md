@@ -16,6 +16,41 @@ MONOLITH is finished at 1.0.2. Its successor is [M0N0LITH-2](https://github.com/
 
 **Status:** 1.0.2 (November 2026). See the [roadmap](docs/ROADMAP.md).
 
+## Quick start
+
+MONOLITH builds on Linux. You need a C++23 compiler (CI uses GCC 13 on Ubuntu 24.04), CMake 3.16 or newer, pkg-config, Python 3, SDL2, and SDL2_ttf 2.0.18 or newer.
+
+On Ubuntu, Debian or Pop!_OS:
+
+```bash
+sudo apt install build-essential cmake pkg-config python3 libsdl2-dev libsdl2-ttf-dev
+```
+
+Build:
+
+```bash
+git clone https://github.com/DanielMellen-University/MONOLITH.git
+cd MONOLITH
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j"$(nproc)"
+```
+
+The first build downloads `stb_image.h` (used for PNG and JPEG wallpapers) and checks its SHA-256, so it needs network access. See [Building](docs/development/building.md) for the dependency list and common build errors.
+
+Run from the repository root so the bundled font and sample wallpapers in `assets/` are found (without the font, MONOLITH looks for DejaVu Sans in the system font folders):
+
+```bash
+./build/monolith
+```
+
+To run the headless test suite that CI runs:
+
+```bash
+ctest --test-dir build --output-on-failure
+```
+
+On first launch, with no saved session, MONOLITH creates `~/.monolith/fs/` and opens Terminal, Filesystem, Text Editor (on `welcome.txt`) and Settings. When you quit, it saves your open windows to `~/.monolith/session.txt` and restores them next time.
+
 ## Apps
 
 | App | What it does | Guide |
@@ -54,41 +89,6 @@ Every app can run in several windows at once. Open them from the Start menu (gam
 - Settings offers six background colors and three wallpaper fit modes. There is no file picker for wallpapers; you type the path.
 
 More limits are listed in [internals/limits.md](docs/internals/limits.md).
-
-## Quick start
-
-MONOLITH builds on Linux. You need a C++23 compiler (CI uses GCC 13 on Ubuntu 24.04), CMake 3.16 or newer, pkg-config, Python 3, SDL2, and SDL2_ttf 2.0.18 or newer.
-
-On Ubuntu, Debian or Pop!_OS:
-
-```bash
-sudo apt install build-essential cmake pkg-config python3 libsdl2-dev libsdl2-ttf-dev
-```
-
-Build:
-
-```bash
-git clone https://github.com/DanielMellen-University/MONOLITH.git
-cd MONOLITH
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build -j"$(nproc)"
-```
-
-The first build downloads `stb_image.h` (used for PNG and JPEG wallpapers) and checks its SHA-256, so it needs network access. See [Building](docs/development/building.md) for the dependency list and common build errors.
-
-Run from the repository root so the bundled font and sample wallpapers in `assets/` are found (without the font, MONOLITH looks for DejaVu Sans in the system font folders):
-
-```bash
-./build/monolith
-```
-
-To run the headless test suite that CI runs:
-
-```bash
-ctest --test-dir build --output-on-failure
-```
-
-On first launch, with no saved session, MONOLITH creates `~/.monolith/fs/` and opens Terminal, Filesystem, Text Editor (on `welcome.txt`) and Settings. When you quit, it saves your open windows to `~/.monolith/session.txt` and restores them next time.
 
 ## How it works
 
