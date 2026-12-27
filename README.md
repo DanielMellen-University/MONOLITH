@@ -10,7 +10,7 @@ MONOLITH is a small desktop environment that runs as one Linux program. It is wr
 
 Most of what a desktop normally gets from the operating system is built here instead. The window manager handles dragging, resizing, focus, z-order and session restore. Apps talk to the shell through one controller interface and never call each other. Every file save goes through an atomic writer, so a failed save leaves the old file as it was. That makes the repo a compact look at event routing, UI state and safe file I/O in modern C++.
 
-MONOLITH is finished. Its successor is [M0N0LITH-2](https://github.com/DanielMellen-University/M0N0LITH-2), written in [Relic](https://github.com/DanielMellen-University/Relic).
+MONOLITH is finished at 1.0.2. Its successor is [M0N0LITH-2](https://github.com/DanielMellen-University/M0N0LITH-2), written in [Relic](https://github.com/DanielMellen-University/Relic).
 
 ![MONOLITH desktop with the Text Editor, Terminal and Filesystem open, then Snake launched from the Start menu](docs/demo.gif)
 
