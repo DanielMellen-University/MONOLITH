@@ -10,7 +10,7 @@ MONOLITH is a personal mini-OS that runs as a single Linux program. It is a desk
 
 MONOLITH is finished. Its successor is [M0N0LITH-2](https://github.com/DanielMellen-University/M0N0LITH-2), written in [Relic](https://github.com/DanielMellen-University/Relic).
 
-![MONOLITH desktop with Text Editor, Drawing, Terminal and Filesystem open](docs/images/desktop.png)
+![MONOLITH desktop with the Text Editor, Terminal and Filesystem open, then Snake launched from the Start menu](docs/demo.gif)
 
 **Status:** 1.0.2 (November 2026). See the [roadmap](docs/ROADMAP.md).
 
