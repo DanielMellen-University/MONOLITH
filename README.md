@@ -8,6 +8,8 @@
 
 MONOLITH is a small desktop environment that runs as one Linux program. It is written in C++23 on SDL2 and draws everything itself inside a single window: a window manager with overlapping windows, a taskbar, a Start menu and desktop icons, plus nine built-in apps. Its files live in their own filesystem under `~/.monolith/`, kept apart from the rest of your home folder. You start one binary and work inside it.
 
+Most of what a desktop normally gets from the operating system is built here instead. The window manager handles dragging, resizing, focus, z-order and session restore. Apps talk to the shell through one controller interface and never call each other. Every file save goes through an atomic writer, so a failed save leaves the old file as it was. That makes the repo a compact look at event routing, UI state and safe file I/O in modern C++.
+
 MONOLITH is finished. Its successor is [M0N0LITH-2](https://github.com/DanielMellen-University/M0N0LITH-2), written in [Relic](https://github.com/DanielMellen-University/Relic).
 
 ![MONOLITH desktop with the Text Editor, Terminal and Filesystem open, then Snake launched from the Start menu](docs/demo.gif)
