@@ -122,7 +122,7 @@ flowchart TD
 - **Atomic writes.** Every write goes to a hidden temporary file next to the target and is renamed into place only after it is fully written and synced, so a failed save never leaves a half-written file.
 - **App registry.** One table in `src/window/AppRegistry.hpp` drives the Start menu, the desktop icons and session restore.
 
-Read [Architecture](docs/architecture.md) for the full picture.
+The diagram leaves out the smaller helpers: the text texture cache, clip helpers, and the session and Start menu filter code. Read [Architecture](docs/architecture.md) for the full picture.
 
 ## Assurance
 
